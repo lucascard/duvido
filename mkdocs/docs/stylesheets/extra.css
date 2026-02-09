@@ -1,0 +1,27 @@
+/* Ajustes visuais para a documentação */
+
+/* Página inicial: destaque no hero */
+.home-page .md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Cards da página inicial */
+.home-page .md-typeset .grid {
+  gap: 1rem;
+}
+
+/* Blocos de código com cantos suaves */
+.md-typeset pre > code {
+  border-radius: 0.4rem;
+}
+
+/* Admonitions um pouco mais suaves */
+.md-typeset .admonition {
+  border-radius: 0.5rem;
+}
+
+/* Links internos com transição */
+.md-typeset a {
+  transition: color 0.15s ease;
+}

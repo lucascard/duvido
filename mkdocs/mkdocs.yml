@@ -1,0 +1,78 @@
+# PredictR — Documentação de produto
+# MkDocs com tema Material (configuração mínima)
+
+site_name: PredictR
+site_description: Documentação de produto do MVP PredictR
+site_author: Equipe PredictR
+
+theme:
+  name: material
+  language: pt
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Ativar modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Ativar modo claro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search:
+      lang: pt
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Início: index.md
+  - Visão:
+    - vision/overview.md
+    - vision/principles.md
+    - vision/non-goals.md
+    - vision/glossary.md
+  - Regras do jogo:
+    - game-rules/predictions.md
+    - game-rules/prediction-lifecycle.md
+    - game-rules/points-system.md
+    - game-rules/rankings.md
+    - game-rules/groups.md
+    - game-rules/badges.md
+  - Fluxos:
+    - flows/onboarding.md
+    - flows/create-prediction.md
+    - flows/place-bet.md
+    - flows/close-prediction.md
+    - flows/view-leaderboard.md
+  - FAQ:
+    - faq/general.md
+    - faq/edge-cases.md
+  - Decisões:
+    - decisions/adr-001-no-real-money.md
+    - decisions/adr-002-client-side-mvp.md
+
+docs_dir: docs
+site_dir: site
