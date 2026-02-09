@@ -5,6 +5,10 @@ site_name: PredictR
 site_description: Documentação de produto do MVP PredictR
 site_author: Equipe PredictR
 
+# Ajuste com seu usuário e repositório; a URL é a do GitHub Pages
+repo_url: https://github.com/lucascard/duvido
+site_url: https://lucascard.github.io/duvido/
+
 theme:
   name: material
   language: pt
@@ -73,6 +77,7 @@ nav:
   - Decisões:
     - decisions/adr-001-no-real-money.md
     - decisions/adr-002-client-side-mvp.md
+  - Publicar no GitHub Pages: github-pages.md
 
 docs_dir: docs
 site_dir: site

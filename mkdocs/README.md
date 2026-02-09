@@ -5,7 +5,7 @@ Documentação do projeto em [MkDocs](https://www.mkdocs.org/).
 ## Setup
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt 
 ```
 
 ## Desenvolvimento (servidor com hot reload)
